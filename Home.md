@@ -43,10 +43,10 @@ Welcome to the Startup Exchange website wiki! This doc outlines the high-level g
 ## Content
 
 ### Home
+* Startup Exchange is the entrepreneurial community that empowers students to support and inspire each other to build their dreams and live an alternative lifestyle.
 ### About
-* Core Values
-    * Our Mission
-        * Startup Exchange is the entrepreneurial community that empowers students to support and inspire each other to build their dreams and live an alternative lifestyle.
+* What are we all about?
+    * Core Values
         * **Hustle.** The people of Startup Exchange together work, sweat, and bleed to do what needs to be done. Startup Exchangers are self-starters—persistent for what they want, and always hungry for more.
         * **Innovation.** Startup Exchange thinks differently and challenges the status quo. We encourage people to be creative and disrupt the industries around us.
         * **Empowerment.** We create a place where people can learn and grow beyond even Startup Exchange. We erase the illusion of the startup world by making it accessible to anyone with drive. 
