@@ -45,6 +45,7 @@ Welcome to the Startup Exchange website wiki! This doc outlines the high-level g
 ### Home
 
 * Startup Exchange is the entrepreneurial community that empowers students to support and inspire each other to build their dreams and live an alternative lifestyle.
+* People are the core platform for change and innovation. That’s why we created a community to support people's’ efforts and make key connections in their lives. We are an exchange of ideas, inspiration and insight. Whether you’re a hacker, hipster or storyteller, you belong here. 
 
 ### About
 
