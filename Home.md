@@ -33,7 +33,7 @@ Welcome to the Startup Exchange website wiki! This doc outlines the high-level g
     * Past/present student testimonials
     * Students can attend mini case comp/consulting sessions to help mentors with their own startup issues
     * Never-ending slack panel of mentors will also allow mentors to network
-    * Students are future hires
+    * Students are future hires for their companies so they don't have to do recruiting. This is a low-key recruiting opportunity
 
 
 
