@@ -31,6 +31,12 @@ Welcome to the Startup Exchange website wiki! This doc outlines the high-level g
 ### Mentors/Advisors/Industry Professionals
 * Why help students?
     * Past/present student testimonials
+    * Students can attend mini case comp/consulting sessions to help mentors with their own startup issues
+    * Never-ending slack panel of mentors will also allow mentors to network
+    * Students are future hires
+
+
+
     * Page describing what we need
         * Speakers for meetings/big events
         * Mentors for panels/workshops/activities
