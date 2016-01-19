@@ -51,6 +51,8 @@ This is Startup Exchange. We move at the speed of innovation. Try to keep up.
 
 Startup Exchange is the entrepreneurial community that empowers students to support and inspire each other to build their dreams and live an alternative lifestyle. 
 
+Whether you're a serial entrepreneur, or budding with ideas, we want you in our community. 
+
 Mentors:
 
 Our community of builders, hustlers, storytellers and hackers thrives from the support that only mentors like you can provide. Everyone is looking for a way to expand their ideas and improve their designs. Your help can change their as we work to change ours. Our mentors also enjoy a lively Slack channel to connect with other mentors in the Exchange as well as recruitment and consulting opportunities. 
