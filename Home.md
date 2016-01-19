@@ -47,6 +47,15 @@ Welcome to the Startup Exchange website wiki! This doc outlines the high-level g
     * Specific email to the point of contact for mentor engagement
 
 ## Content
+This is Startup Exchange. We move at the speed of innovation. Try to keep up. 
+
+Startup Exchange is the entrepreneurial community that empowers students to support and inspire each other to build their dreams and live an alternative lifestyle. 
+
+Mentors:
+
+Our community of builders, hustlers, storytellers and hackers thrives from the support that only mentors like you can provide. Everyone is looking for a way to expand their ideas and improve their designs. Your help can change the world. 
+
+
 
 ### Home
 
